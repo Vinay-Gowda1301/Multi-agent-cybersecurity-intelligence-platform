@@ -1,0 +1,5 @@
+[
+ {"question":"What are the six functions of NIST CSF 2.0?","expected_source":"NIST.CSWP.29.pdf","relevant_chunk_ids":[]},
+ {"question":"What does CIS Control 1 address?","expected_source":"CIS_Controls__v8__Critical_Security_Controls__2023_08.pdf","relevant_chunk_ids":[]},
+ {"question":"Explain the purpose of the Access Control family in NIST SP 800-53 Rev. 5.","expected_source":"NIST.SP.800-53r5.pdf","relevant_chunk_ids":[]}
+]
